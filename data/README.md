@@ -1,59 +1,48 @@
 # Data
 
-Every file in this folder is downloaded by a notebook. We have not manually entered or edited any of the records. Notebook 01 collects the permit files, notebook 04 collects the property and income files, and notebook 05 collects the alteration permits. Each download skips itself if the file is already on disk, so re-running a notebook does not re-fetch what you already have.
+[Back to the project overview](../README.md)
+
+Every file here was downloaded by a notebook. We have not typed in or edited a single record by hand.
 
 ## raw/
 
-### Collected by notebook 01
-
-**`new_construction_building_permits_2016_2024.csv`** contains 9,486 rows, each a new construction building permit that Philadelphia issued between 2016 and 2024. It includes residential and commercial building permits only, and it is the foundation of our analysis.
-
-**`all_permits_by_year_2016_2024.csv`** contains nine rows comparing the total number of permits the city issued each year with the number classified as new construction. Notebook 02 uses this file to distinguish changes in construction activity from changes in recordkeeping.
-
-**`permit_record_system_by_month_2016_2024.csv`** groups monthly permits by the computer system that recorded them. This file helped us pinpoint when Philadelphia completed its transition between permit systems.
-
-### Collected by notebook 04
-
-**`property_assessments.csv`** contains 4,586 rows, one for each parcel that appears on a residential new construction permit and that the Office of Property Assessment recognises. It carries market value, the taxable and exempt portions of the building and land, the property category and the year built. The exempt building value is the abatement itself, which is how we can tell which parcels actually received the tax break.
-
-**`tract_median_home_value.csv`** contains 320 rows, one per census tract, with the number of residential parcels in the tract and the median market value among them. We use it to sort neighborhoods by how expensive they are, using a figure that no single builder's decision could move.
-
-**`irs_income_by_zip_2021.csv`** contains 201 rows, one per Pennsylvania ZIP code beginning 19, with the number of tax returns filed, total adjusted gross income and the average income per return. Only 43 of these ZIP codes appear in Philadelphia permits; the rest are suburbs and never match.
-
-### Collected by notebook 05
-
-**`census_building_permits_by_county_2020_2024.csv`** contains 300 rows, one per county per month from January 2020 to December 2024, covering Philadelphia and the four Pennsylvania counties that border it. It records how many residential buildings each county permitted, and separately how many of those the county actually reported rather than the Census Bureau estimating. That second column matters: Philadelphia did not file from June to November 2021, so we use the city's own records for Philadelphia and these figures only for the suburbs. It comes from the Census Bureau's Building Permits Survey.
-
-**`alteration_building_permits_2020_2024.csv`** contains 25,855 rows covering April 2020 to December 2024, each one a building permit to add to or alter an existing structure. 16,216 are residential and 9,639 are commercial. These are our comparison group, because Council cut the abatement for new construction and left the abatement for improving an existing home alone.
-
-All permit and assessment files come from the City of Philadelphia, through OpenDataPhilly, from the public SQL endpoint at https://phl.carto.com/api/v2/sql. The permit files were downloaded on November 24, 2026 and the remainder on December 3, 2026. The income file comes from the Internal Revenue Service's Statistics of Income, 2021 ZIP code data.
-
-## Why we only count building permits
-
-A single house can generate a small mountain of paperwork. In addition to a building permit, a construction project may require separate permits for electrical work, plumbing, heating and fire sprinklers. Counting every permit could mean counting the same house four or five times, with more complicated projects carrying greater weight in our analysis.
-
-We therefore keep only Residential Building Permit and Commercial Building Permit records.
-
-## Why we also count addresses
-
-Filtering to building permits is not enough on its own. A large development files one building permit per house, on the same day, at the same address. In December 2021 a single project at 2001 Beach Street was issued 134 permits, more than a fifth of that month.
-
-So wherever it matters we count distinct addresses as well as permits. Both numbers are real and they answer different questions: permits measure how much paperwork reached the city, addresses measure how many separate construction projects were involved. Notebook 05 reports both side by side and checks that the address count is not sensitive to how the city writes an address.
-
-## The columns that matter
-
-| Column | What we use it for |
-|---|---|
-| `permitissuedate` | Identifies when the city issued the permit and whether it met the tax deadline. |
-| `permitdescription` | Distinguishes residential permits from commercial permits. |
-| `typeofwork` | Separates New Construction from Addition and/or Alteration, which is what makes the comparison group possible. |
-| `address` | Groups permits into separate construction projects. |
-| `opa_account_num` | Links permit records to property assessments, as `parcel_number`. |
-| `censustract` | Connects permit records to neighborhood values. The permit file stores the full six digit code, like 035200, while the assessment file stores the short form, 352. |
-| `zip` | Links to IRS income data. Some rows carry the four digit extension, so we take the first five characters. |
+| File | Rows | What it is |
+|---|---:|---|
+| [new_construction_building_permits_2016_2024.csv](raw/new_construction_building_permits_2016_2024.csv) | 9,486 | Every new construction building permit the city issued from 2016 to 2024. The foundation of the project. |
+| [all_permits_by_year_2016_2024.csv](raw/all_permits_by_year_2016_2024.csv) | 9 | Total permits issued each year against the number marked new construction. This is what told us a records change from a building boom. |
+| [permit_record_system_by_month_2016_2024.csv](raw/permit_record_system_by_month_2016_2024.csv) | 108 | Monthly permits split by which computer system recorded them. Shows when the city switched over. |
+| [property_assessments.csv](raw/property_assessments.csv) | 4,586 | One row per parcel that appears on a residential new construction permit. Carries market value and the exempt building value, which is the abatement itself. |
+| [tract_median_home_value.csv](raw/tract_median_home_value.csv) | 320 | Median home value for each census tract. Used to sort neighborhoods by how expensive they are. |
+| [irs_income_by_zip_2021.csv](raw/irs_income_by_zip_2021.csv) | 201 | Tax returns and total income for each Pennsylvania ZIP code. Only 43 of them show up in Philadelphia permits. |
+| [census_building_permits_by_county_2020_2024.csv](raw/census_building_permits_by_county_2020_2024.csv) | 300 | Residential buildings permitted each month in Philadelphia and the four counties beside it. |
+| [alteration_building_permits_2020_2024.csv](raw/alteration_building_permits_2020_2024.csv) | 25,855 | Permits to alter an existing building. These are our comparison group inside the city. |
 
 ## cleaned/
 
-The file `monthly_new_construction_2020_2024.csv` contains 57 rows, covering every month from April 2020 through December 2024. Each row holds the residential permit count, the number of separate residential addresses those permits covered, and the commercial permit count. Notebook 03 produces this file.
+[monthly_new_construction_2020_2024.csv](cleaned/monthly_new_construction_2020_2024.csv) has 57 rows, one for every month from April 2020 to December 2024. Each row holds the residential permit count, the number of separate addresses those permits covered, and the commercial permit count.
 
-We deliberately start in April 2020 rather than 2016 because Philadelphia changed its permit records system during that period. The older records use different classifications, making direct comparisons unreliable. Notebook 02 explains how we identified this problem and selected our starting date.
+It starts in April 2020 rather than 2016 because the city changed permit systems partway through, and the older records are not counted the same way.
+
+## Two things worth knowing about permits
+
+One house makes several permits. A project needs separate permits for electrical work, plumbing, heating and sprinklers. We keep only building permits, so one house is not counted five times.
+
+One permit is also not one project. A large development files one building permit per house, on the same day, at the same address. 2001 Beach Street alone was issued 134 permits in December 2021. So wherever it matters, we count separate addresses as well as permits.
+
+## The columns we use
+
+| Column | What we use it for |
+|---|---|
+| `permitissuedate` | When the city issued the permit, and whether it beat the deadline |
+| `permitdescription` | Residential against commercial |
+| `typeofwork` | New construction against alteration, which is what makes the comparison group possible |
+| `address` | Groups permits into separate projects |
+| `opa_account_num` | Links a permit to its property assessment, where it is called `parcel_number` |
+| `censustract` | Links to neighborhood values. The permit file stores the full code, 035200, and the assessment file the short form, 352 |
+| `zip` | Links to the IRS income data. Some rows carry the four digit extension, so we take the first five characters |
+
+## Where it comes from
+
+Permits and property assessments come from the City of Philadelphia through OpenDataPhilly, from the public endpoint at `https://phl.carto.com/api/v2/sql`. The permit files were downloaded on 24 November 2026 and the rest on 3 December 2026.
+
+Suburban permit counts come from the Census Bureau’s Building Permits Survey. Income comes from the IRS Statistics of Income, 2021 ZIP code data.
