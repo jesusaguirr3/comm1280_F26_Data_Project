@@ -17,9 +17,3 @@ We kept sketching out another chart, and it kept feeling like more of what we ha
 The call and response turned out to be the part that actually mattered. One of us has a number, the other keeps asking for the next one, and the shape of the song carries you through the findings in order without us having to stop and explain. "Tell me more, tell me more" is more or less what the last three weeks sounded like anyway.
 
 Every figure in the lyrics is a real one. The lyrics file ends with a table listing the notebook each number comes from, so anything we sing can be checked against the analysis.
-
-### A note on the recording
-
-We recorded this about 2,000 miles apart, on different machines, in different rooms, so there are a few discrepancies in it. Our levels do not match exactly, one of the takes picked up the backing track through the laptop speakers, and the two voices were lined up afterwards rather than sung together in a room. We each sang our own lines along to the same karaoke track, then synced the recordings.
-
-It is not a studio recording and was never going to be. Both voices are ours, and so is every number in it.
