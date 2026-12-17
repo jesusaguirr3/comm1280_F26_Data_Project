@@ -14,7 +14,7 @@ Every file here was downloaded by a notebook. We have not typed in or edited a s
 | [property_assessments.csv](raw/property_assessments.csv) | 4,586 | One row per parcel that appears on a residential new construction permit. Carries market value and the exempt building value, which is the abatement itself. |
 | [tract_median_home_value.csv](raw/tract_median_home_value.csv) | 320 | Median home value for each census tract. Used to sort neighborhoods by how expensive they are. |
 | [irs_income_by_zip_2021.csv](raw/irs_income_by_zip_2021.csv) | 201 | Tax returns and total income for each Pennsylvania ZIP code. Only 43 of them show up in Philadelphia permits. |
-| [census_building_permits_by_county_2020_2024.csv](raw/census_building_permits_by_county_2020_2024.csv) | 300 | Residential buildings permitted each month in Philadelphia and the four counties beside it. |
+| [census_building_permits_by_county_2020_2024.csv](raw/census_building_permits_by_county_2020_2024.csv) | 300 | Single family buildings permitted each month in Philadelphia and the four counties beside it, with a second column saying whether the county filed its return or the Bureau estimated it. |
 | [alteration_building_permits_2020_2024.csv](raw/alteration_building_permits_2020_2024.csv) | 25,855 | Permits to alter an existing building. These are our comparison group inside the city. |
 
 ## cleaned/
