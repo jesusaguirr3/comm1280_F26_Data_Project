@@ -6,7 +6,7 @@ This folder holds the two pieces of the project meant for people who are not goi
 
 The written piece. It covers Philadelphia’s ten-year abatement, the December 2021 deadline, the rush developers made for it, and the building that never came back afterwards. It stands on its own, so you do not need the code or the charts to follow it.
 
-## `december_nights_song.md` and `december_nights.mp3`
+## `december_nights_song.md` and `december_nights.mp4`
 
 A song, for two voices, with our own words over the backing track to "Summer Nights" from Grease.
 
