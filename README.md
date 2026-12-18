@@ -68,4 +68,4 @@ Building permits and property assessments come from the City of Philadelphia, th
 
 We also read Philadelphia City Council bills 190944-A, 200366, 200556 and 200653, along with the Office of Property Assessment’s rehab abatement application. Those told us which permits each policy actually touched.
 
-Full citations are on the references slide of our presentations.
+Full citations for every source, with a note on where each one is used, are in [REFERENCES.md](REFERENCES.md). They are also on the references slide of our presentations.
