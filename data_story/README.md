@@ -6,7 +6,7 @@ This folder holds the two pieces of the project meant for people who are not goi
 
 ## [The written piece](data_story.md)
 
-Philadelphia’s ten-year abatement, the December 2021 deadline, the rush developers made for it, and the building that never came back afterwards. It stands on its own, so you do not need the code or the charts to follow it.
+“Last Call at the Permit Office.” Philadelphia’s ten-year abatement, the December 2021 deadline, the rush developers made for it, and the twenty months of building that never came back. About a ten minute read, with three charts. It stands on its own, so you do not need the notebooks to follow it.
 
 ## [December Nights](december_nights.mp4)
 
