@@ -38,29 +38,33 @@ Three things we got wrong at first.
 
 ### [data](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/tree/main/data)
 
-The permit, property and income files, exactly as we downloaded them, plus the cleaned monthly construction counts. [What each file holds.](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data/README.md)
+Every permit, property and income file exactly as we downloaded it, plus the cleaned monthly counts the analysis runs on. Nothing in here was typed in or edited by hand. [What each file holds, and how many rows.](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data/README.md)
 
 ### [data_analysis](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/tree/main/data_analysis)
 
-Five notebooks. They run in order.
+Five notebooks that run in order, from pulling the raw permits to the comparison that separates the tax change from the economy. Each one is written to be followed without reading the code, and every chart and table is saved in the file, so nothing has to be run to see the results.
 
-1. [Collecting the permit records](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_analysis/01_collect_permit_data.ipynb)
-2. [Checking what the records can and cannot show](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_analysis/02_data_quality_and_coverage.ipynb)
-3. [The December rush, and the years after it](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_analysis/03_the_deadline_effect.ipynb)
-4. [Which neighborhoods rushed hardest](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_analysis/04_assessments_and_neighborhoods.ipynb)
-5. [Philadelphia against its suburbs](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_analysis/05_finding_a_comparison_group.ipynb)
+1. [Collecting the permit records](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_analysis/01_collect_permit_data.ipynb). Pulls every permit from the city’s public endpoint and sets the filter the rest of the project depends on.
+2. [Checking what the records can and cannot show](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_analysis/02_data_quality_and_coverage.ipynb). Finds the records system switch that makes anything before April 2020 unusable, and explains what that costs us.
+3. [The December rush, and the years after it](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_analysis/03_the_deadline_effect.ipynb). Measures the spike, then asks whether the deadline moved building or lost it.
+4. [Which neighborhoods rushed hardest](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_analysis/04_assessments_and_neighborhoods.ipynb). Tests whether the rush tracked how much the tax break was worth, and how many of those sites were ever built on.
+5. [Philadelphia against its suburbs](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_analysis/05_finding_a_comparison_group.ipynb). The comparison group that answers the question, plus every check we ran to try to break the result.
 
 ### [data_story](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/tree/main/data_story)
 
-- [The written piece.](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_story/data_story.md) Our findings for a general reader, start to finish.
-- [December Nights.](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_story/december_nights.mp4) A song, in two voices. Our own words set to "Summer Nights" from Grease. [The lyrics are here.](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_story/december_nights_song.md)
+- Blog: [Last Call at the Permit Office](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_story/data_story.md). Our blog, which digs into the whole thing, from what a property tax abatement actually is to what Philadelphia lost when it ended one. About a ten minute read, with three charts.
+- Creative media output: [December Nights](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_story/december_nights.mp4). Our remix of "Summer Nights" from Grease, rewritten and sung by the two of us, which runs through the story of the deadline in about three and a half minutes. Every figure in it is one of ours. [The lyrics, and where each number comes from.](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/data_story/december_nights_song.md)
 
 ### [presentations](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/tree/main/presentations)
 
-- [Final presentation](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/presentations/COMM%201280%20-%20Final%20Presentation.pdf)
-- [Initial presentation](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/presentations/COMM%201280%20-%20Initial%20Presentation.pdf)
+- [Final presentation](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/presentations/COMM%201280%20-%20Final%20Presentation.pdf). Nine slides. The policy change, the four datasets, the December rush, whether building moved or was lost, the suburban comparison group, where the rush was biggest, and what we can and cannot say.
+- [Initial presentation](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/presentations/COMM%201280%20-%20Initial%20Presentation.pdf). Six slides from November, setting out the question and our first look at the spike, ending with the four things we said we would do next.
 
-Both are also in the folder as PowerPoint files.
+Both are in the folder as PowerPoint files as well as PDFs.
+
+### [REFERENCES.md](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/REFERENCES.md)
+
+Every source behind the project in APA, with a note under each one saying where we used it.
 
 ## Where the data comes from
 
