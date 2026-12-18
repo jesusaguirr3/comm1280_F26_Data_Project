@@ -66,6 +66,10 @@ Both are in the folder as PowerPoint files as well as PDFs.
 
 Every source behind the project in APA, with a note under each one saying where we used it.
 
+### [AI_USAGE.md](https://github.com/jesusaguirr3/comm1280_F26_Data_Project/blob/main/AI_USAGE.md)
+
+How we used AI on this project, which tool, and what we used it for.
+
 ## Where the data comes from
 
 Building permits and property assessments come from the City of Philadelphia, through OpenDataPhilly. Suburban permit counts come from the Census Bureau’s Building Permits Survey. Neighborhood income comes from the IRS Statistics of Income, by ZIP code.
